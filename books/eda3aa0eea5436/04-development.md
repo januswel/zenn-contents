@@ -63,7 +63,7 @@ https://en.wikipedia.org/wiki/Transactive_memory
 
 経験学習は人間の学習における鉄板の理論です。経験したことを振り返り、世界へ適応するためのルールやガイドラインを自ら構築、それを活かして行動し、適応できているかを測定するとともに新たな経験を得ていくといったサイクルです。
 
-https://zenn.dev/beingish/articles/4eb8a47c96275f
+https://being-i.sh/blog/experiential-learning/
 
 ### OJT <-> OFF-JT
 
